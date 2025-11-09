@@ -1,0 +1,31 @@
+{
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    },
+    {
+      "src": "agent/agent.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/agent/(.*)",
+      "dest": "/agent/agent.py"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ],
+  "env": {
+    "GOOGLE_API_KEY": "@google_api_key",
+    "NEXT_PUBLIC_COPILOT_LICENSE_KEY": "@copilot_license_key"
+  },
+  "functions": {
+    "agent/agent.py": {
+      "runtime": "python3.9"
+    }
+  }
+}
