@@ -20,9 +20,10 @@ A powerful AI-powered investment analysis application built with CopilotKit, Goo
 ## 🛠️ Local Development
 
 1. **Clone the repository**
+
    ```bash
-   git clone <repository-url>
-   cd aispreadsheet
+   git clone https://github.com/W3JDev/copilotkit-adk-investment-analyst.git
+   cd copilotkit-adk-investment-analyst
    ```
 
 2. **Install dependencies**
